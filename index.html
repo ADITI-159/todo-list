@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>To-Do List Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>To-Do List</h1>
+
+</header>
+
+<main>
+
+    <label for="taskInput">Task:</label>
+
+<label for="taskInput">
+Task:
+</label>
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter task"
+aria-label="Task input">
+
+    <button id="addBtn">Add Task</button>
+<button onclick="filterTasks('all')">
+    All
+</button>
+
+<button onclick="filterTasks('active')">
+    Active
+</button>
+
+<button onclick="filterTasks('completed')">
+    Completed
+</button>
+    <ul id="taskList"></ul>
+<!--
+
+    <button onclick="filterTasks('all')">
+        All
+    </button>
+
+    <button onclick="filterTasks('active')">
+        Active
+    </button>
+
+    <button onclick="filterTasks('completed')">
+        Completed
+        -->
+    </button>
+</main>
+    <script src="javascript.js"></script>
+
+</body>
+</html>
